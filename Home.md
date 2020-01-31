@@ -27,10 +27,10 @@ import Painter from "mp-painter";
 // onReady 中
 let painter = new Painter(uni.createCanvasContext("canvas"));
 await painter.draw({
-    type: "text",
-    color: "#fcc",
-    fontSize: 60, // = 60rpx
-    content: "Hello World" //绘制的文本
+    type: "text", // 绘制文本元素
+    color: "#fcc", // 文本颜色为 #fcc
+    fontSize: 60, //  文字字号为 60rpx
+    content: "Hello World" // 绘制的文本内容
 });
 ```
 更多示例可参考 [example](https://github.com/xlfsummer/mp-painter/tree/master/example/src/pages) 文件夹
