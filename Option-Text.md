@@ -1,4 +1,4 @@
-用于绘制单行文本
+绘制单行文本
 
 ```js
 new Painter(canvasContext).draw({
@@ -29,4 +29,4 @@ new Painter(canvasContext).draw({
 
 tips:
 - 文本不会换行
-- 注意 align / baseline 与 css 中的 text-align/vertical-align 不同，代表的是锚点位置 
+- 注意 align / baseline 与 css 中的 text-align/vertical-align 不同，代表的是锚点位置
