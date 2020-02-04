@@ -16,6 +16,8 @@ new Painter(canvasContext).draw({
   fontSize: 30,
   /** 字重 normal 或 bold */
   fontWeight: "normal",
+  /** 字型 normal 或 italic */
+  fontStyle: "normal",
   /** 锚点水平位置, "left" 表示锚点在文字内容的左边  */
   align: "left",
   /** 锚点垂直位置, "top" 表示锚点位于文字内容的上边 */
