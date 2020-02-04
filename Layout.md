@@ -11,7 +11,7 @@ container 的 direction 为 "vertical"，
 有子元素 child1 和 child2 并且它们的 `position` 为 `"static"` 时
 ```
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓┅┅┅
-┃  contianer             ↑          ┃ ↑
+┃  container             ↑          ┃ ↑
 ┃                   child1.top      ┃ │
 ┃                        ↓          ┃ │
 ┃               ┌────────────────┐  ┃ │
@@ -26,5 +26,6 @@ container 的 direction 为 "vertical"，
 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛┅┅┅
 ┇←─────────────   W  ──────────────→┇
 ```
-其中 H 为 container 的 `hiehgt` 设置为 "auto" 时自动计算出的高度
-W 为 continer 的 `width` 设置为 "auto" 时自动计算出的宽度
+其中
+- H 为 container 的 `hiehgt` 设置为 "auto" 时自动计算出的高度
+- W 为 container 的 `width` 设置为 "auto" 时自动计算出的宽度
