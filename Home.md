@@ -1,8 +1,10 @@
 # 功能介绍
+
 * 声明式地创建适用于 [uniapp](https://uniapp.dcloud.io/) 的 canvas 海报
 * 支持 text / rect / line / text-block / image 等对象绘制
 * 支持基于文字宽度的多行文本换行，lineClamp 控制
 * 基于 typescript 的友好代码提示
+![代码提示](https://raw.githubusercontent.com/wiki/xlfsummer/mp-painter/assets/IntelliSense.gif)
 * 支持水平、垂直排列布局和绝对定位
 * 会自动将支付宝的绘制尺寸放大两倍，解决其绘制模糊的问题
 * 支持 `transform` 及 `clip`
