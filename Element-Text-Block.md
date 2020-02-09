@@ -20,3 +20,6 @@ new Painter(canvasContext).draw({
   lineClamp: 3
 });
 ```
+# 示例
+- [site](http://mp-painter.xlf-summer.cn/#/pages/textBlock/textBlock)
+- [code](https://github.com/xlfsummer/mp-painter/blob/master/example/src/pages/textBlock/textBlock.vue)

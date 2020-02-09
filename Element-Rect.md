@@ -18,3 +18,6 @@ new Painter(canvasContext).draw({
   border-radius: 0
 });
 ```
+# 示例
+- [site](https://mp-painter.xlf-summer.cn/#/pages/rect/rect)
+- [code](https://github.com/xlfsummer/mp-painter/blob/master/example/src/pages/rect/rect.vue)

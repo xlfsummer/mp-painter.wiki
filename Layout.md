@@ -1,3 +1,11 @@
+# 元素定位方式
+
+不同于 css， mp-painter 的定位中只有 `top`, `left` 没有 `margin`, `padding`, `right` 或 `bottom`。
+
+当元素为静态定位时，可把 top, left 当作 css 中的 margin-top, margin-left。
+
+当元素为绝对定位时，可把 top, left 当作 css 中的 top, left。
+
 # 静态定位与绝对定位
 每个绘制元素选项都有 `position` 属性，`position` 属性可取 `"static"` 或 `"absolute"`，一般在 container 元素中你才会用到它们，因为只有 container 元素可以包含多个子元素。
 

@@ -19,6 +19,11 @@ new Painter(canvasContext).draw({
 });
 ```
 
+# 示例
+- [site](https://mp-painter.xlf-summer.cn/#/pages/image/image)
+- [code](https://github.com/xlfsummer/mp-painter/blob/master/example/src/pages/image/image.vue)
+
+
 tips:
 - 图片地址 `src` 支持网络图片地址和使用 `uni.downloadFile` 下载图片后得到的地址
 - `objectFit` 的取值目前仅支持 `"fill"` 和 `"contain"`

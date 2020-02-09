@@ -33,4 +33,7 @@ await painter.draw({
     content: "Hello World" // 绘制的文本内容
 });
 ```
-更多示例可参考 [example](https://github.com/xlfsummer/mp-painter/tree/master/example/src/pages) 文件夹
+
+# 示例
+- [site](https://mp-painter.xlf-summer.cn/)
+- [code](https://github.com/xlfsummer/mp-painter/tree/master/example)

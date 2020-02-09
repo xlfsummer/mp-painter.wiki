@@ -5,6 +5,6 @@ ElementOption 是所有元素绘制选项的父接口，所有的元素绘制选
 属性|类型|默认值|描述
 ---|----|----|----
 type|string|必填|绘制元素的类型
-position|`"absolute"`或`"static"`|`"static"`|详见布局
-left|number|0|元素描点据左边的距离
-top|number|0|元素描点据上边的距离
+position|`"absolute"` 或 `"static"`| `"static"` |定位为方式，详见 [布局](https://github.com/xlfsummer/mp-painter/wiki/Layout)
+left|number|0|元素锚点据左边的距离，详见 [布局](https://github.com/xlfsummer/mp-painter/wiki/Layout)
+top|number|0|元素锚点据上边的距离，详见 [布局](https://github.com/xlfsummer/mp-painter/wiki/Layout)

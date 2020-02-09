@@ -19,3 +19,12 @@ new Painter(canvasContext).draw({
   children: []
 });
 ```
+
+# container 尺寸的计算
+
+当选项中的 `width`/`height` 不为 `"auto"` 时则直接使用设定的值作为 container 的 `width`/`height` ，否则根据 container 的子元素自动计算，见 [布局](https://github.com/xlfsummer/mp-painter/wiki/Layout)
+
+# 示例
+
+- [site](https://mp-painter.xlf-summer.cn/#/pages/textBlock/container)
+- [code](https://github.com/xlfsummer/mp-painter/blob/master/example/src/pages/container/container.vue)

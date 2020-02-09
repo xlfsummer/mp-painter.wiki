@@ -29,6 +29,11 @@ new Painter(canvasContext).draw({
 });
 ```
 
+# 示例
+- [site](https://mp-painter.xlf-summer.cn/#/pages/text/text)
+- [code](https://github.com/xlfsummer/mp-painter/blob/master/example/src/pages/text/text.vue)
+
+
 tips:
 - 文本不会换行
 - 注意 align / baseline 与 css 中的 text-align/vertical-align 不同，代表的是锚点位置
