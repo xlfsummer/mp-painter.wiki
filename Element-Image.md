@@ -25,5 +25,5 @@ new Painter(canvasContext).draw({
 
 
 tips:
-- 图片地址 `src` 支持网络图片地址和使用 `uni.downloadFile` 下载图片后得到的地址
-- `objectFit` 的取值目前仅支持 `"fill"` 和 `"contain"`
+- 图片地址 `src` 支持网络图片地址和使用 `uni.downloadFile` 下载图片后得到的地址, 使用时需要将要绘制的图片域名配置到 downloadFile 域名白名单中
+- `objectFit` 的取值目前支持 `"fill"`, `"contain"` 和 `"cover"`
