@@ -8,6 +8,7 @@
 * 支持水平、垂直排列布局和绝对定位
 * 会自动将支付宝的绘制尺寸放大两倍，解决其绘制模糊的问题
 * 支持 `transform` 及 `clip`
+* 支持在原生微信小程序中使用，请参考[微信小程序中使用npm包](https://developers.weixin.qq.com/miniprogram/dev/devtools/npm.html)
 
 # 注意事项
 * 目前项目处于早期阶段，API 可能会发生变化，使用时 `package.json` 版本号前务必使用 **~** 作为前缀，而不是 **^**。
