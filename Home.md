@@ -11,7 +11,6 @@
 * 支持在原生微信小程序中使用，请参考[微信小程序中使用npm包](https://developers.weixin.qq.com/miniprogram/dev/devtools/npm.html)
 
 # 注意事项
-* 目前项目处于早期阶段，API 可能会发生变化，使用时 `package.json` 版本号前务必使用 **~** 作为前缀，而不是 **^**。
 * 目前针对微信、支付宝、百度端做了兼容处理，其它端还未调试，有需要可以在 issue 里反馈
 
 # 安装及使用
