@@ -9,7 +9,7 @@ new Painter(canvasContext).draw({
   /** 绘制矩形元素 */
   type: "rect",
   /** 矩形背景颜色 */
-  backgroundColor: "#000",
+  background: "#000",
   /** 矩形的宽度 */
   width: 400,
   /** 矩形的高度 */
