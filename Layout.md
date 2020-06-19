@@ -7,7 +7,7 @@
 当元素为绝对定位时，可把 top, left 当作 css 中的 top, left。
 
 # 静态定位与绝对定位
-每个绘制元素选项都有 `position` 属性，`position` 属性可取 `"static"` 或 `"absolute"`，一般在 container 元素中你才会用到它们，因为只有 container 元素可以包含多个子元素。
+每个绘制元素选项都有 `position` 属性，`position` 属性可取 `"static"` 或 `"absolute"`，一般只有在 container 的子元素中你才会用到它们，因为只有 container 可以包含多个子元素。
 
 ## 静态定位的布局方向
 container 的 direction 属性表示 container 中子元素的排列方向
