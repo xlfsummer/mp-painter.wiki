@@ -22,7 +22,7 @@ new Painter(canvasContext).draw({
 ```
 
 # 示例
-- [demo](https://mp-painter.xlf-summer.cn/#/pages/image/image)
+- [site](https://mp-painter.xlf-summer.cn/#/pages/image/image)
 - [code](https://github.com/xlfsummer/mp-painter/blob/master/example/src/pages/image/image.vue)
 
 
