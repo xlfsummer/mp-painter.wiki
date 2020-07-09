@@ -18,7 +18,7 @@ new Painter(canvasContext).draw({
   fontWeight: "normal",
   /** 字型 normal 或 italic */
   fontStyle: "normal",
-  /** 文字状装饰 none 或 line-through */
+  /** 文字装饰 none 或 line-through */
   textDecoration: "none",
   /** 锚点水平位置, "left" 表示锚点在文字内容的左边  */
   align: "left",
