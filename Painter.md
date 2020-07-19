@@ -1,4 +1,4 @@
-# Painter
+# `Painter`
 `Painter` 是 `mp-painter` 默认导出的类。
 
 
