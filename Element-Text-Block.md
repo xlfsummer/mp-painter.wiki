@@ -23,3 +23,6 @@ new Painter(canvasContext).draw({
 # 示例
 - [site](http://mp-painter.xlf-summer.cn/#/pages/textBlock/textBlock)
 - [code](https://github.com/xlfsummer/mp-painter/blob/master/example/src/pages/textBlock/textBlock.vue)
+
+# tips:
+- 不支持手动换行，如果内容中包含换行符，绘制时会被去除
