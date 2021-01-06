@@ -39,3 +39,4 @@ new Painter(canvasContext).draw({
 tips:
 - 文本不会换行
 - 注意 align / baseline 与 css 中的 text-align/vertical-align 不同，代表的是锚点位置
+- 如果内容中包含换行符，绘制时会被去除
