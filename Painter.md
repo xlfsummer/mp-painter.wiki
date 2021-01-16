@@ -82,3 +82,40 @@ try {
 
 
 ```
+
+
+## `Painter.prototype.layout`
+
+用于测量元素的尺寸
+```js
+painter.layout(option)
+```
+
+### 参数
+
+参数   |可选|类型                          
+-------|---|------------------------------
+option |否 |`BuiltInPainterElementOption`
+
+### 返回
+`Promise<Size>`
+
+返回的 `Size` 不包括元素的 `left` 和 `top`
+
+### 示例
+
+```js
+
+const painter = new Paitner(uni.createCanvasContext("canvas"));
+
+const { width, height } = await painter.layout({
+  "type": "text-block",
+  "width": 500,
+  "content": "npm 的全称是 Node Package Manager，是一个基于 Node.js 的包管理器，创建初衷是让 JavaScript 开发人员能够更容易地分享和重用代码。"
+});
+
+// width: 500
+// height: 150
+```
+
+查看在线 DEMO [相关页面](https://mp-painter.xlf-summer.cn/#/pages/dynamicCanvasSize/dynamicCanvasSize)
