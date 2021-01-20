@@ -6,7 +6,7 @@
 ```js
 new Painter(ctx, option)
 ```
-### 参数
+
 参数         |可选|类型                    |备注
 -------------|---|------------------------|---
 ctx          |否 |`CanvasContext`         | 即 [`uni.createCanvasContext`](https://uniapp.dcloud.io/api/canvas/createCanvasContext) 的返回值
@@ -18,9 +18,9 @@ option.upx2px|是 |`(upx:number) => number`| 表示 mp-painter 的数字与最�
 
 > 查看相关 [DEMO](https://mp-painter.xlf-summer.cn/#/pages/unit/unit)
 
-### 返回值
+- 返回类型:
 
-Painter 的实例
+`Painter`
 
 如果设置：
 ```js
@@ -37,13 +37,12 @@ let option = {
 ```js
 painter.draw(option)
 ```
-### 参数
 
 参数   |可选|类型                          
 -------|---|------------------------------
 option |否 |`BuiltInPainterElementOption`
 
-#### option 
+`option`
 
 所谓 `BuiltInPainterElementOption` 类型，就是 mp-painter 中定义的任意元素的绘制选项，这个选项上有一些公共的 [属性](https://github.com/xlfsummer/mp-painter/wiki/Element-Option), 每一种元素类型都有这些属性。
 
@@ -59,8 +58,9 @@ option |否 |`BuiltInPainterElementOption`
 - transform
   - 还未完善文档，可参考 [DEMO](https://mp-painter.xlf-summer.cn/#/pages/transform/transform) 和 [DEMO源码](https://github.com/xlfsummer/mp-painter/blob/master/example/src/pages/transform/transform.vue)
 
-### 返回
-`Promise`
+- 返回类型:
+
+`Promise<any>`
 
 当 Promsie resolve 则表示绘制完成
 所以 `draw` 可以像下面这样使用
@@ -91,18 +91,17 @@ try {
 painter.layout(option)
 ```
 
-### 参数
-
 参数   |可选|类型                          
 -------|---|------------------------------
 option |否 |`BuiltInPainterElementOption`
 
-### 返回
+- 返回类型:
+
 `Promise<Size>`
 
 返回的 `Size` 不包括元素的 `left` 和 `top`
 
-### 示例
+- 示例:
 
 ```js
 
